@@ -1,0 +1,161 @@
+{
+ "style": "",
+ "images": {
+  "r_sea": {
+   "aspect": "4:3",
+   "prompt": "Wide calm blue sea with gentle white waves on a sandy beach, clear sky, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_mountain": {
+   "aspect": "4:3",
+   "prompt": "Green mountain ridge with a winding hiking trail and wildflowers, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_city": {
+   "aspect": "4:3",
+   "prompt": "Sunny modern city skyline with tall plain glass buildings and a wide street, no signs, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_island": {
+   "aspect": "4:3",
+   "prompt": "Small green island with white sand and turquoise water seen from a boat deck railing, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_valley": {
+   "aspect": "4:3",
+   "prompt": "Clear mountain stream running over smooth rocks in a green valley, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_spa": {
+   "aspect": "4:3",
+   "prompt": "Outdoor stone hot spring pool with soft steam among green trees, wooden bucket on the edge, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_flower": {
+   "aspect": "4:3",
+   "prompt": "Colorful bouquet of mixed spring flowers wrapped in plain kraft paper on a light table, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_cake": {
+   "aspect": "4:3",
+   "prompt": "Small whole strawberry cream cake on a white plate with a single candle, plain table, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_book": {
+   "aspect": "4:3",
+   "prompt": "A neat stack of three plain-cover hardback books with a bookmark ribbon on a wooden table, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_mug": {
+   "aspect": "4:3",
+   "prompt": "Pastel ceramic mug with steam on a wooden tray beside a small plant, plain mug without print, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_plant": {
+   "aspect": "4:3",
+   "prompt": "Small green potted plant in a terracotta pot on a bright windowsill, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_scarf": {
+   "aspect": "4:3",
+   "prompt": "Soft folded knit scarf in warm red and cream stripes on a light wooden surface, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_comedy": {
+   "aspect": "4:3",
+   "prompt": "A bowl of popcorn spilling over with colorful confetti and party streamers on a bright table, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_horror": {
+   "aspect": "4:3",
+   "prompt": "Dim empty old hallway with a flickering lamp and a long shadow, eerie but not gory, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_drama": {
+   "aspect": "4:3",
+   "prompt": "Rain on a window with a single paper tissue box and a warm lamp glow, tender melancholic mood, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_action": {
+   "aspect": "4:3",
+   "prompt": "A sports car speeding on an empty desert road with dust trail, dramatic sky, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_space": {
+   "aspect": "4:3",
+   "prompt": "A small rocket launching beside a bright ringed planet and stars, illustrated cinematic photo look, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_anime": {
+   "aspect": "4:3",
+   "prompt": "Colorful hand-drawn style sky with floating paper lanterns over a quiet village, painted animation look, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_run": {
+   "aspect": "4:3",
+   "prompt": "Running shoes on a park track with morning light, shoelaces untied, track lanes, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_bike": {
+   "aspect": "4:3",
+   "prompt": "A plain city bicycle leaning on a railing along a riverside bike path, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_swim": {
+   "aspect": "4:3",
+   "prompt": "Bright clear swimming pool with lane ropes and sunlight ripples, no people, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_hike": {
+   "aspect": "4:3",
+   "prompt": "Hiking boots and a trekking pole on a rocky mountain trail with a wide view, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_badminton": {
+   "aspect": "4:3",
+   "prompt": "Two badminton rackets and a shuttlecock on a clean indoor court floor, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_yoga": {
+   "aspect": "4:3",
+   "prompt": "Rolled yoga mat with a small towel and water bottle on a bright wooden floor near a window, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_boardgame": {
+   "aspect": "4:3",
+   "prompt": "A colorful board game laid on a living room table with dice and wooden pieces, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_chicken": {
+   "aspect": "4:3",
+   "prompt": "A plain paper-free tray of crispy golden fried chicken pieces with a dipping sauce bowl, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_projector": {
+   "aspect": "4:3",
+   "prompt": "A small projector casting a bright blank beam onto a white living room wall, cozy cushions, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_karaoke": {
+   "aspect": "4:3",
+   "prompt": "A microphone on a cushion beside a speaker in a cozy living room, no screen text, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_cooking": {
+   "aspect": "4:3",
+   "prompt": "A pot and chopped vegetables on a tidy bright kitchen counter, steam rising, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_dessert": {
+   "aspect": "4:3",
+   "prompt": "A plate of assorted macarons and small fruit tarts on a light table, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_cafe": {
+   "aspect": "4:3",
+   "prompt": "A bright cafe table by a window with two plain cups and a small plant, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_hanok": {
+   "aspect": "4:3",
+   "prompt": "A traditional Korean tiled-roof house village lane in clear daylight, wooden doors and stone walls, no signs, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_park": {
+   "aspect": "4:3",
+   "prompt": "A sunny green park with a winding path, benches and tall trees, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_bowling": {
+   "aspect": "4:3",
+   "prompt": "A bowling lane with a bright ball rolling toward plain white pins, no screens or signs, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_rooftop": {
+   "aspect": "4:3",
+   "prompt": "A rooftop garden with wooden decks, string lights unlit and potted plants, blue sky, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_river": {
+   "aspect": "4:3",
+   "prompt": "A calm riverside walking path with grass and a wide river under a clear sky, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_forest": {
+   "aspect": "4:3",
+   "prompt": "A soft dirt forest trail with sunlight through green leaves, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_field": {
+   "aspect": "4:3",
+   "prompt": "An empty school-style sports field with green grass and white lane lines under blue sky, no goals text, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  },
+  "r_alley": {
+   "aspect": "4:3",
+   "prompt": "A quiet tidy neighborhood alley with low houses, potted plants and warm sunlight, no signs, bright warm daylight, soft natural light, cheerful everyday mood, no people, no faces, no text, no logos, no signage, photorealistic, sharp, 4:3"
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "room",
+  "title": "다들 언제 돼?",
+  "en": "WHEN ARE YOU FREE",
+  "short": "네 명 모두에게 좋아를 받아라",
+  "tagline": "날마다 바뀌는 단톡방 — 네 친구의 사정을 읽고 모두가 좋아할 약속을 잡아라. 한 판 1~2분",
+  "share": "날마다 바뀌는 단톡방 — 네 친구 모두에게 좋아를 받는 약속을 잡아라. 한 판 1~2분",
+  "about": [
+    "네 친구가 모인 단톡방에서 날짜 · 장소 · 메뉴를 골라 약속을 제안하는 짧은 퍼즐 게임입니다.",
+    "친구마다 숨은 사정이 있어요. 대화 속 한마디를 읽고 모두가 좋아를 누를 조합을 찾으면 성공.",
+    "단톡방은 날마다 바뀌고, 한 판은 1~2분이면 끝납니다.",
+    "로그인 없이 휴대폰 브라우저에서 바로 할 수 있어요."
+  ],
+  "status": "live",
+  "time": "1~2분",
+  "categories": ["퍼즐"],
+  "tone": "warm",
+  "color": "#ff7a3d",
+  "background": "#1c140e",
+  "images": {
+    "card": "/room/img/m_cover.webp",
+    "share": "/room/og.jpg",
+    "icon": "/room/icon-192.png",
+    "icon512": "/room/icon-512.png"
+  },
+  "hash": "/room",
+  "standalone": true
+}

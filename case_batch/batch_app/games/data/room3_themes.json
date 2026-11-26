@@ -1,0 +1,626 @@
+[
+ {
+  "id": "dinner",
+  "title": "저녁 약속",
+  "chipTitle": "요일",
+  "cardTitle": "메뉴",
+  "go": "가자",
+  "cover": "m_menu_pizza",
+  "chips": [
+   {
+    "id": 0,
+    "short": "월",
+    "full": "월요일"
+   },
+   {
+    "id": 1,
+    "short": "화",
+    "full": "화요일"
+   },
+   {
+    "id": 2,
+    "short": "수",
+    "full": "수요일"
+   },
+   {
+    "id": 3,
+    "short": "목",
+    "full": "목요일"
+   },
+   {
+    "id": 4,
+    "short": "금",
+    "full": "금요일"
+   },
+   {
+    "id": 5,
+    "short": "토",
+    "full": "토요일"
+   },
+   {
+    "id": 6,
+    "short": "일",
+    "full": "일요일"
+   }
+  ],
+  "cards": [
+   {
+    "id": "noodle",
+    "name": "국수",
+    "ic": "UtensilsCrossed",
+    "img": "m_menu_noodle"
+   },
+   {
+    "id": "meat",
+    "name": "고기",
+    "ic": "Beef",
+    "img": "m_menu_meat"
+   },
+   {
+    "id": "pizza",
+    "name": "피자",
+    "ic": "Pizza",
+    "img": "m_menu_pizza"
+   },
+   {
+    "id": "sushi",
+    "name": "초밥",
+    "ic": "Fish",
+    "img": "m_menu_sushi"
+   },
+   {
+    "id": "stew",
+    "name": "찌개",
+    "ic": "Soup",
+    "img": "m_menu_stew"
+   },
+   {
+    "id": "salad",
+    "name": "샐러드",
+    "ic": "Salad",
+    "img": "m_menu_salad"
+   }
+  ]
+ },
+ {
+  "id": "trip",
+  "title": "주말 여행",
+  "chipTitle": "날짜",
+  "cardTitle": "여행지",
+  "go": "가자",
+  "cover": "r_sea",
+  "chips": [
+   {
+    "id": 0,
+    "short": "1주",
+    "full": "첫째 주말"
+   },
+   {
+    "id": 1,
+    "short": "2주",
+    "full": "둘째 주말"
+   },
+   {
+    "id": 2,
+    "short": "3주",
+    "full": "셋째 주말"
+   },
+   {
+    "id": 3,
+    "short": "4주",
+    "full": "넷째 주말"
+   },
+   {
+    "id": 4,
+    "short": "5주",
+    "full": "마지막 주말"
+   }
+  ],
+  "cards": [
+   {
+    "id": "sea",
+    "name": "바다",
+    "ic": "Waves",
+    "img": "r_sea"
+   },
+   {
+    "id": "mountain",
+    "name": "산",
+    "ic": "Mountain",
+    "img": "r_mountain"
+   },
+   {
+    "id": "city",
+    "name": "도시",
+    "ic": "Building2",
+    "img": "r_city"
+   },
+   {
+    "id": "island",
+    "name": "섬",
+    "ic": "Palmtree",
+    "img": "r_island"
+   },
+   {
+    "id": "valley",
+    "name": "계곡",
+    "ic": "Droplets",
+    "img": "r_valley"
+   },
+   {
+    "id": "spa",
+    "name": "온천",
+    "ic": "Bath",
+    "img": "r_spa"
+   }
+  ]
+ },
+ {
+  "id": "gift",
+  "title": "선물 모으기",
+  "chipTitle": "예산",
+  "cardTitle": "선물",
+  "go": "사자",
+  "cover": "r_flower",
+  "chips": [
+   {
+    "id": 0,
+    "short": "1만",
+    "full": "1만 원"
+   },
+   {
+    "id": 1,
+    "short": "2만",
+    "full": "2만 원"
+   },
+   {
+    "id": 2,
+    "short": "3만",
+    "full": "3만 원"
+   },
+   {
+    "id": 3,
+    "short": "5만",
+    "full": "5만 원"
+   },
+   {
+    "id": 4,
+    "short": "7만",
+    "full": "7만 원"
+   },
+   {
+    "id": 5,
+    "short": "10만",
+    "full": "10만 원"
+   }
+  ],
+  "cards": [
+   {
+    "id": "flower",
+    "name": "꽃다발",
+    "ic": "Flower2",
+    "img": "r_flower"
+   },
+   {
+    "id": "cake",
+    "name": "케이크",
+    "ic": "Cake",
+    "img": "r_cake"
+   },
+   {
+    "id": "book",
+    "name": "책",
+    "ic": "BookOpen",
+    "img": "r_book"
+   },
+   {
+    "id": "mug",
+    "name": "머그컵",
+    "ic": "Coffee",
+    "img": "r_mug"
+   },
+   {
+    "id": "plant",
+    "name": "화분",
+    "ic": "Sprout",
+    "img": "r_plant"
+   },
+   {
+    "id": "scarf",
+    "name": "목도리",
+    "ic": "Shirt",
+    "img": "r_scarf"
+   }
+  ]
+ },
+ {
+  "id": "movie",
+  "title": "영화 보기",
+  "chipTitle": "시간대",
+  "cardTitle": "장르",
+  "go": "보자",
+  "cover": "r_space",
+  "chips": [
+   {
+    "id": 0,
+    "short": "아침",
+    "full": "아침"
+   },
+   {
+    "id": 1,
+    "short": "점심",
+    "full": "점심"
+   },
+   {
+    "id": 2,
+    "short": "오후",
+    "full": "오후"
+   },
+   {
+    "id": 3,
+    "short": "저녁",
+    "full": "저녁"
+   },
+   {
+    "id": 4,
+    "short": "밤",
+    "full": "밤"
+   },
+   {
+    "id": 5,
+    "short": "심야",
+    "full": "심야"
+   }
+  ],
+  "cards": [
+   {
+    "id": "comedy",
+    "name": "코미디",
+    "ic": "Laugh",
+    "img": "r_comedy"
+   },
+   {
+    "id": "horror",
+    "name": "공포",
+    "ic": "Ghost",
+    "img": "r_horror"
+   },
+   {
+    "id": "drama",
+    "name": "감동",
+    "ic": "Drama",
+    "img": "r_drama"
+   },
+   {
+    "id": "action",
+    "name": "액션",
+    "ic": "Swords",
+    "img": "r_action"
+   },
+   {
+    "id": "space",
+    "name": "우주",
+    "ic": "Rocket",
+    "img": "r_space"
+   },
+   {
+    "id": "anime",
+    "name": "만화",
+    "ic": "Tv",
+    "img": "r_anime"
+   }
+  ]
+ },
+ {
+  "id": "sport",
+  "title": "같이 운동",
+  "chipTitle": "요일",
+  "cardTitle": "종목",
+  "go": "하자",
+  "cover": "r_hike",
+  "chips": [
+   {
+    "id": 0,
+    "short": "월",
+    "full": "월요일"
+   },
+   {
+    "id": 1,
+    "short": "화",
+    "full": "화요일"
+   },
+   {
+    "id": 2,
+    "short": "수",
+    "full": "수요일"
+   },
+   {
+    "id": 3,
+    "short": "목",
+    "full": "목요일"
+   },
+   {
+    "id": 4,
+    "short": "금",
+    "full": "금요일"
+   },
+   {
+    "id": 5,
+    "short": "토",
+    "full": "토요일"
+   },
+   {
+    "id": 6,
+    "short": "일",
+    "full": "일요일"
+   }
+  ],
+  "cards": [
+   {
+    "id": "run",
+    "name": "달리기",
+    "ic": "Footprints",
+    "img": "r_run"
+   },
+   {
+    "id": "bike",
+    "name": "자전거",
+    "ic": "Bike",
+    "img": "r_bike"
+   },
+   {
+    "id": "swim",
+    "name": "수영",
+    "ic": "Waves",
+    "img": "r_swim"
+   },
+   {
+    "id": "hike",
+    "name": "등산",
+    "ic": "Mountain",
+    "img": "r_hike"
+   },
+   {
+    "id": "shuttle",
+    "name": "배드민턴",
+    "ic": "Feather",
+    "img": "r_badminton"
+   },
+   {
+    "id": "yoga",
+    "name": "요가",
+    "ic": "PersonStanding",
+    "img": "r_yoga"
+   }
+  ]
+ },
+ {
+  "id": "house",
+  "title": "집들이 날",
+  "chipTitle": "날짜",
+  "cardTitle": "준비",
+  "go": "하자",
+  "cover": "r_boardgame",
+  "chips": [
+   {
+    "id": 0,
+    "short": "이번 금",
+    "full": "이번 금"
+   },
+   {
+    "id": 1,
+    "short": "이번 토",
+    "full": "이번 토"
+   },
+   {
+    "id": 2,
+    "short": "이번 일",
+    "full": "이번 일"
+   },
+   {
+    "id": 3,
+    "short": "다음 금",
+    "full": "다음 금"
+   },
+   {
+    "id": 4,
+    "short": "다음 토",
+    "full": "다음 토"
+   },
+   {
+    "id": 5,
+    "short": "다음 일",
+    "full": "다음 일"
+   }
+  ],
+  "cards": [
+   {
+    "id": "boardgame",
+    "name": "보드게임",
+    "ic": "Dices",
+    "img": "r_boardgame"
+   },
+   {
+    "id": "chicken",
+    "name": "치킨",
+    "ic": "Drumstick",
+    "img": "r_chicken"
+   },
+   {
+    "id": "projector",
+    "name": "영화 상영",
+    "ic": "Projector",
+    "img": "r_projector"
+   },
+   {
+    "id": "karaoke",
+    "name": "노래 대결",
+    "ic": "Mic",
+    "img": "r_karaoke"
+   },
+   {
+    "id": "cooking",
+    "name": "직접 요리",
+    "ic": "CookingPot",
+    "img": "r_cooking"
+   },
+   {
+    "id": "dessert",
+    "name": "디저트",
+    "ic": "IceCreamCone",
+    "img": "r_dessert"
+   }
+  ]
+ },
+ {
+  "id": "alumni",
+  "title": "동창 모임",
+  "chipTitle": "시간",
+  "cardTitle": "장소",
+  "go": "가자",
+  "cover": "r_hanok",
+  "chips": [
+   {
+    "id": 0,
+    "short": "12시",
+    "full": "낮 12시"
+   },
+   {
+    "id": 1,
+    "short": "2시",
+    "full": "오후 2시"
+   },
+   {
+    "id": 2,
+    "short": "4시",
+    "full": "오후 4시"
+   },
+   {
+    "id": 3,
+    "short": "6시",
+    "full": "저녁 6시"
+   },
+   {
+    "id": 4,
+    "short": "8시",
+    "full": "밤 8시"
+   }
+  ],
+  "cards": [
+   {
+    "id": "cafe",
+    "name": "카페",
+    "ic": "Coffee",
+    "img": "r_cafe"
+   },
+   {
+    "id": "hanok",
+    "name": "한옥 마을",
+    "ic": "Landmark",
+    "img": "r_hanok"
+   },
+   {
+    "id": "park",
+    "name": "공원",
+    "ic": "TreePine",
+    "img": "r_park"
+   },
+   {
+    "id": "bowling",
+    "name": "볼링장",
+    "ic": "Target",
+    "img": "r_bowling"
+   },
+   {
+    "id": "rooftop",
+    "name": "옥상 정원",
+    "ic": "Sunset",
+    "img": "r_rooftop"
+   },
+   {
+    "id": "boardcafe",
+    "name": "보드 카페",
+    "ic": "Dices",
+    "img": "r_boardgame"
+   }
+  ]
+ },
+ {
+  "id": "pet",
+  "title": "반려동물 산책",
+  "chipTitle": "시간",
+  "cardTitle": "장소",
+  "go": "가자",
+  "cover": "r_forest",
+  "chips": [
+   {
+    "id": 0,
+    "short": "새벽",
+    "full": "새벽"
+   },
+   {
+    "id": 1,
+    "short": "아침",
+    "full": "아침"
+   },
+   {
+    "id": 2,
+    "short": "점심",
+    "full": "점심"
+   },
+   {
+    "id": 3,
+    "short": "오후",
+    "full": "오후"
+   },
+   {
+    "id": 4,
+    "short": "저녁",
+    "full": "저녁"
+   },
+   {
+    "id": 5,
+    "short": "밤",
+    "full": "밤"
+   }
+  ],
+  "cards": [
+   {
+    "id": "park",
+    "name": "공원",
+    "ic": "Trees",
+    "img": "r_park"
+   },
+   {
+    "id": "river",
+    "name": "강변",
+    "ic": "Waves",
+    "img": "r_river"
+   },
+   {
+    "id": "forest",
+    "name": "숲길",
+    "ic": "TreePine",
+    "img": "r_forest"
+   },
+   {
+    "id": "beach",
+    "name": "바닷가",
+    "ic": "Shell",
+    "img": "r_sea"
+   },
+   {
+    "id": "field",
+    "name": "운동장",
+    "ic": "Goal",
+    "img": "r_field"
+   },
+   {
+    "id": "alley",
+    "name": "골목",
+    "ic": "Route",
+    "img": "r_alley"
+   }
+  ]
+ }
+]
